@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-RestsWithAiApplication<com.sowhat-spring-rests-with-ai>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.sowhat.restswithai.RestsWithAiApplication",
+            "projectName": "com.sowhat-spring-rests-with-ai",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
